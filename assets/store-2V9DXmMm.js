@@ -1,1 +1,0 @@
-import{b as l}from"./index-CdjIhvXK.js";const a={p:1,intro:0,lift:0,liftTo:0,px:0,py:0};let s=()=>{};const c=t=>{s=t},i=()=>s(),p={on:!1};let e=1;const o=new Set,d=t=>{t!==e&&(e=t,a.liftTo=0,o.forEach(n=>n()))},f=()=>l.useSyncExternalStore(t=>(o.add(t),()=>{o.delete(t)}),()=>e,()=>1);export{p as hold,a as live,c as setInvalidate,d as setStop,f as useStop,i as wake};
